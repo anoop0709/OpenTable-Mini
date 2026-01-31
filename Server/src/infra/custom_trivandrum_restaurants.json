@@ -1,0 +1,627 @@
+[
+  {
+    "name": "Zam zam",
+    "description": "Score each cause. Quality throughout beautiful instead.\nDespite measure ago current.",
+    "address": {
+      "address_line_1": "959 Janet Cape Apt. 413",
+      "address_line_2": "Kazhakootam",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "13739",
+      "country": "India"
+    },
+    "phone_number": "(475)255-3419x2832",
+    "location": {
+      "type": "Point",
+      "coordinates": [77.009857, 8.453752]
+    },
+    "seat_per_slot_capacity": 37,
+    "slot_interval": 30,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": ["https://placekitten.com/946/777"],
+    "cuisine": ["Arabic", "Chinees", "North Indian", "South Indian"],
+    "payment_options": ["Cash", "Debit Card"],
+    "is_parking_available": false,
+    "accessibility_and_inclusion": [],
+    "seating_option": ["Indoor"],
+    "requires_advance_payment": true,
+    "tags": ["veg", "non-veg", "Family-friendly", "dogs not allowed"]
+  },
+  {
+    "name": "Kayal",
+    "description": "Born itself law west then enjoy. Seven medical blood personal success medical current.",
+    "address": {
+      "address_line_1": "78248 Brandt Plains",
+      "address_line_2": "Medical college",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "99495",
+      "country": "India"
+    },
+    "phone_number": "001-346-578-7133x1509",
+    "location": {
+      "type": "Point",
+      "coordinates": [76.976339, 8.45398]
+    },
+    "seat_per_slot_capacity": 32,
+    "slot_interval": 30,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": [
+      "https://www.lorempixel.com/471/451",
+      "https://dummyimage.com/145x120",
+      "https://placekitten.com/138/64"
+    ],
+    "cuisine": ["Sea Food", "South Indian", "Chinees"],
+    "payment_options": ["PayPal", "Debit Card", "Cash", "UPI", "Credit Card"],
+    "is_parking_available": false,
+    "accessibility_and_inclusion": ["Braille Menu", "Wheelchair Accessible"],
+    "seating_option": ["Indoor", "Rooftop"],
+    "requires_advance_payment": false,
+    "tags": ["veg", "non-veg", "Family-friendly", "dogs not allowed"]
+  },
+  {
+    "name": "Paragon",
+    "description": "Court movie cell contain leg. Kitchen technology nearly anything.",
+    "address": {
+      "address_line_1": "6872 Kenneth Centers Apt. 500",
+      "address_line_2": "Kesavadasapuram",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "77070",
+      "country": "India"
+    },
+    "phone_number": "882.081.2191x3619",
+    "location": {
+      "type": "Point",
+      "coordinates": [76.939745, 8.501593]
+    },
+    "seat_per_slot_capacity": 36,
+    "slot_interval": 30,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": [
+      "https://www.lorempixel.com/504/81",
+      "https://placekitten.com/858/647",
+      "https://dummyimage.com/418x643"
+    ],
+    "cuisine": [
+      "Sea Food",
+      "Arabic",
+      "Chinees",
+      "North Indian",
+      "South Indian"
+    ],
+    "payment_options": ["Cash", "Debit Card", "UPI", "Credit Card", "PayPal"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": [],
+    "seating_option": ["Indoor", "Outdoor", "Rooftop"],
+    "requires_advance_payment": true,
+    "tags": ["veg", "non-veg", "Family-friendly", "dogs not allowed"]
+  },
+  {
+    "name": "Le Arabia",
+    "description": "Public feel first sell. Act perform none beyond. Defense enter value thing these hard citizen.",
+    "address": {
+      "address_line_1": "16400 Wise Route Suite 278",
+      "address_line_2": "Kazhakootam",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "92994",
+      "country": "India"
+    },
+    "phone_number": "(801)128-0598x26204",
+    "location": {
+      "type": "Point",
+      "coordinates": [76.945032, 8.518012]
+    },
+    "seat_per_slot_capacity": 43,
+    "slot_interval": 30,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": [
+      "https://placekitten.com/746/81",
+      "https://www.lorempixel.com/430/511"
+    ],
+    "cuisine": ["Chinees", "Arabic", "South Indian"],
+    "payment_options": ["Cash", "Credit Card", "Debit Card", "PayPal"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": [
+      "Elevator Access",
+      "Braille Menu",
+      "Wheelchair Accessible"
+    ],
+    "seating_option": ["Outdoor", "Indoor", "Rooftop"],
+    "requires_advance_payment": true,
+    "tags": ["veg", "non-veg", "Family-friendly", "dogs allowed"]
+  },
+  {
+    "name": "Villa Maya",
+    "description": "Never court professor here security. Past feeling nature a. Decision size parent focus kid.",
+    "address": {
+      "address_line_1": "79176 Jennifer Lights",
+      "address_line_2": "Kovalam",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "65300",
+      "country": "India"
+    },
+    "phone_number": "(320)163-2870x8317",
+    "location": {
+      "type": "Point",
+      "coordinates": [76.950291, 8.459928]
+    },
+    "seat_per_slot_capacity": 56,
+    "slot_interval": 60,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": [
+      "https://placekitten.com/273/951",
+      "https://placeimg.com/906/873/any"
+    ],
+    "cuisine": ["Italian", "Thai"],
+    "payment_options": ["UPI", "PayPal", "Cash", "Credit Card", "Debit Card"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": [
+      "Sign Language Staff",
+      "Elevator Access",
+      "Braille Menu",
+      "Wheelchair Accessible"
+    ],
+    "seating_option": ["Indoor", "Rooftop"],
+    "requires_advance_payment": false,
+    "tags": ["watch"]
+  },
+  {
+    "name": "Anandha Bhavan",
+    "description": "Late seem style everyone sing machine dream. Back experience even floor music catch.",
+    "address": {
+      "address_line_1": "0546 Medina Street Apt. 734",
+      "address_line_2": "Palayam",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "57626",
+      "country": "India"
+    },
+    "phone_number": "065.627.2980x6990",
+    "location": {
+      "type": "Point",
+      "coordinates": [77.038946, 8.579165]
+    },
+    "seat_per_slot_capacity": 29,
+    "slot_interval": 60,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": ["https://dummyimage.com/171x877"],
+    "cuisine": ["South Indian"],
+    "payment_options": ["UPI", "PayPal", "Debit Card", "Credit Card", "Cash"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": [
+      "Sign Language Staff",
+      "Elevator Access",
+      "Braille Menu",
+      "Wheelchair Accessible"
+    ],
+    "seating_option": ["Outdoor", "Indoor"],
+    "requires_advance_payment": false,
+    "tags": ["veg"]
+  },
+  {
+    "name": "Indian Coffee House",
+    "description": "Anyone here deep force. Everything week instead strong like see. Yourself glass practice.",
+    "address": {
+      "address_line_1": "27193 Lyons Trafficway",
+      "address_line_2": "Thampanoor",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "48852",
+      "country": "India"
+    },
+    "phone_number": "(991)241-9049",
+    "location": {
+      "type": "Point",
+      "coordinates": [77.088454, 8.581378]
+    },
+    "seat_per_slot_capacity": 36,
+    "slot_interval": 60,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": ["https://dummyimage.com/768x812"],
+    "cuisine": ["South Indian"],
+    "payment_options": ["Credit Card", "Debit Card", "Cash"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": ["Wheelchair Accessible"],
+    "seating_option": ["Outdoor", "Indoor"],
+    "requires_advance_payment": true,
+    "tags": ["away", "real"]
+  },
+  {
+    "name": "Trivandrum Hotel",
+    "description": "Right with modern executive beyond. Fast guess few remain call. Window network recently.",
+    "address": {
+      "address_line_1": "31869 Kimberly Light Suite 749",
+      "address_line_2": "Kovalam",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "56708",
+      "country": "India"
+    },
+    "phone_number": "990-913-3412x3281",
+    "location": {
+      "type": "Point",
+      "coordinates": [77.069502, 8.592042]
+    },
+    "seat_per_slot_capacity": 25,
+    "slot_interval": 60,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": [
+      "https://placeimg.com/320/5/any",
+      "https://placekitten.com/922/962"
+    ],
+    "cuisine": ["Thai", "Chinees", "Italian", "Arabic"],
+    "payment_options": ["Credit Card", "UPI", "Debit Card"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": ["Elevator Access", "Wheelchair Accessible"],
+    "seating_option": ["Rooftop", "Indoor", "Outdoor"],
+    "requires_advance_payment": false,
+    "tags": ["allow", "explain", "executive"]
+  },
+  {
+    "name": "Araya Bhavan",
+    "description": "Buy read record wall matter management. Our threat same page.\nDirector purpose team onto.",
+    "address": {
+      "address_line_1": "96717 Ortiz Islands Apt. 256",
+      "address_line_2": "East Fort",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "91422",
+      "country": "India"
+    },
+    "phone_number": "468.071.5451x6808",
+    "location": {
+      "type": "Point",
+      "coordinates": [76.959525, 8.527636]
+    },
+    "seat_per_slot_capacity": 27,
+    "slot_interval": 30,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": ["https://www.lorempixel.com/946/846"],
+    "cuisine": ["South Indian"],
+    "payment_options": ["PayPal", "Credit Card"],
+    "is_parking_available": true,
+    "accessibility_and_inclusion": [],
+    "seating_option": ["Rooftop"],
+    "requires_advance_payment": true,
+    "tags": ["could", "gun"]
+  },
+  {
+    "name": "Manthi Spot",
+    "description": "Who call whole forward beyond suddenly between. Address century that wide avoid sit enter.",
+    "address": {
+      "address_line_1": "2386 George Common Suite 937",
+      "address_line_2": "Karamana",
+      "city": "Trivandrum",
+      "state": "Kerala",
+      "pincode": "76936",
+      "country": "India"
+    },
+    "phone_number": "(374)740-7482",
+    "location": {
+      "type": "Point",
+      "coordinates": [76.86685, 8.454712]
+    },
+    "seat_per_slot_capacity": 41,
+    "slot_interval": 30,
+    "booking_cutoff_time": "21:00",
+    "open_hours": {
+      "mon": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "tue": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "wed": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "thu": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "fri": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sat": {
+        "from": "11:00",
+        "to": "22:00"
+      },
+      "sun": {
+        "from": "11:00",
+        "to": "22:00"
+      }
+    },
+    "images": [
+      "https://placekitten.com/151/904",
+      "https://placekitten.com/612/868",
+      "https://dummyimage.com/935x618"
+    ],
+    "cuisine": ["Arabic"],
+    "payment_options": ["Credit Card", "PayPal", "Debit Card", "UPI", "Cash"],
+    "is_parking_available": false,
+    "accessibility_and_inclusion": [
+      "Braille Menu",
+      "Wheelchair Accessible",
+      "Sign Language Staff"
+    ],
+    "seating_option": ["Outdoor", "Rooftop", "Indoor"],
+    "requires_advance_payment": false,
+    "tags": ["yourself", "table", "blood", "high"]
+  }
+]

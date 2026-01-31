@@ -1,0 +1,226 @@
+{
+  "restaurant_id": "6856dfb32bf884769da1a901",
+  "menu": [
+    {
+      "item_category": "starter",
+      "item_name": "Chicken Pakkora",
+      "item_description": "Crispy fried chicken fritters",
+      "item_price": "100.00",
+      "diet_type": "non-veg",
+      "cusine_type": "North Indian",
+      "images": ["starter1.jpg"]
+    },
+    {
+      "item_category": "starter",
+      "item_name": "Paneer Tikka",
+      "item_description": "Grilled spiced paneer cubes",
+      "item_price": "90.00",
+      "diet_type": "veg",
+      "cusine_type": "North Indian",
+      "images": ["starter2.jpg"]
+    },
+    {
+      "item_category": "starter",
+      "item_name": "Veg Spring Rolls",
+      "item_description": "Crispy vegetable rolls",
+      "item_price": "80.00",
+      "diet_type": "veg",
+      "cusine_type": "Chinese",
+      "images": ["starter3.jpg"]
+    },
+    {
+      "item_category": "starter",
+      "item_name": "Fish Fingers",
+      "item_description": "Breaded fried fish strips",
+      "item_price": "110.00",
+      "diet_type": "non-veg",
+      "cusine_type": "Continental",
+      "images": ["starter4.jpg"]
+    },
+
+    {
+      "item_category": "main",
+      "item_name": "Butter Chicken",
+      "item_description": "Creamy tomato-based chicken curry",
+      "item_price": "180.00",
+      "diet_type": "non-veg",
+      "cusine_type": "North Indian",
+      "images": ["main1.jpg"]
+    },
+    {
+      "item_category": "main",
+      "item_name": "Paneer Butter Masala",
+      "item_description": "Rich paneer curry",
+      "item_price": "160.00",
+      "diet_type": "veg",
+      "cusine_type": "North Indian",
+      "images": ["main2.jpg"]
+    },
+    {
+      "item_category": "main",
+      "item_name": "Chicken Biryani",
+      "item_description": "Spiced rice with chicken",
+      "item_price": "190.00",
+      "diet_type": "non-veg",
+      "cusine_type": "Hyderabadi",
+      "images": ["main3.jpg"]
+    },
+    {
+      "item_category": "main",
+      "item_name": "Veg Pulao",
+      "item_description": "Fragrant vegetable rice",
+      "item_price": "130.00",
+      "diet_type": "veg",
+      "cusine_type": "South Indian",
+      "images": ["main4.jpg"]
+    },
+
+    {
+      "item_category": "sidedish",
+      "item_name": "Raita",
+      "item_description": "Curd with herbs and veggies",
+      "item_price": "40.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["side1.jpg"]
+    },
+    {
+      "item_category": "sidedish",
+      "item_name": "Masala Papad",
+      "item_description": "Crispy papad with toppings",
+      "item_price": "30.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["side2.jpg"]
+    },
+    {
+      "item_category": "sidedish",
+      "item_name": "French Fries",
+      "item_description": "Golden fried potato sticks",
+      "item_price": "60.00",
+      "diet_type": "vegan",
+      "cusine_type": "Continental",
+      "images": ["side3.jpg"]
+    },
+    {
+      "item_category": "sidedish",
+      "item_name": "Pickle",
+      "item_description": "Spicy Indian pickle",
+      "item_price": "15.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["side4.jpg"]
+    },
+
+    {
+      "item_category": "platters",
+      "item_name": "Mixed Non-Veg Platter",
+      "item_description": "Assorted meat appetizers",
+      "item_price": "250.00",
+      "diet_type": "non-veg",
+      "cusine_type": "Indian",
+      "images": ["platter1.jpg"]
+    },
+    {
+      "item_category": "platters",
+      "item_name": "Vegetarian Platter",
+      "item_description": "Assorted veg starters",
+      "item_price": "220.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["platter2.jpg"]
+    },
+    {
+      "item_category": "platters",
+      "item_name": "Tandoori Platter",
+      "item_description": "Grilled meat & veg selection",
+      "item_price": "270.00",
+      "diet_type": "non-veg",
+      "cusine_type": "Punjabi",
+      "images": ["platter3.jpg"]
+    },
+    {
+      "item_category": "platters",
+      "item_name": "Combo Thali",
+      "item_description": "Complete Indian meal platter",
+      "item_price": "200.00",
+      "diet_type": "veg",
+      "cusine_type": "South Indian",
+      "images": ["platter4.jpg"]
+    },
+
+    {
+      "item_category": "dessert",
+      "item_name": "Gulab Jamun",
+      "item_description": "Milk-based sweet balls",
+      "item_price": "50.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["dessert1.jpg"]
+    },
+    {
+      "item_category": "dessert",
+      "item_name": "Rasmalai",
+      "item_description": "Cottage cheese soaked in cream",
+      "item_price": "60.00",
+      "diet_type": "veg",
+      "cusine_type": "Bengali",
+      "images": ["dessert2.jpg"]
+    },
+    {
+      "item_category": "dessert",
+      "item_name": "Chocolate Brownie",
+      "item_description": "Rich chocolate dessert",
+      "item_price": "80.00",
+      "diet_type": "veg",
+      "cusine_type": "Western",
+      "images": ["dessert3.jpg"]
+    },
+    {
+      "item_category": "dessert",
+      "item_name": "Ice Cream",
+      "item_description": "Choice of vanilla, chocolate, strawberry",
+      "item_price": "70.00",
+      "diet_type": "veg",
+      "cusine_type": "Western",
+      "images": ["dessert4.jpg"]
+    },
+
+    {
+      "item_category": "beverage",
+      "item_name": "Mango Lassi",
+      "item_description": "Sweet mango yogurt drink",
+      "item_price": "60.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["bev1.jpg"]
+    },
+    {
+      "item_category": "beverage",
+      "item_name": "Masala Chai",
+      "item_description": "Spiced Indian tea",
+      "item_price": "30.00",
+      "diet_type": "veg",
+      "cusine_type": "Indian",
+      "images": ["bev2.jpg"]
+    },
+    {
+      "item_category": "beverage",
+      "item_name": "Cold Coffee",
+      "item_description": "Chilled coffee with cream",
+      "item_price": "70.00",
+      "diet_type": "veg",
+      "cusine_type": "Continental",
+      "images": ["bev3.jpg"]
+    },
+    {
+      "item_category": "beverage",
+      "item_name": "Lemonade",
+      "item_description": "Refreshing lemon drink",
+      "item_price": "50.00",
+      "diet_type": "vegan",
+      "cusine_type": "Global",
+      "images": ["bev4.jpg"]
+    }
+  ]
+}

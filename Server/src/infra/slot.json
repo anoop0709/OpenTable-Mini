@@ -1,0 +1,16 @@
+[
+  {
+    "restaurant_id": "6856dfb32bf884769da1a8f9",
+    "slot_date": "2025-09-04",
+    "slot_time": "18:00",
+    "booked_seats_per_slot": 8,
+    "max_seats_per_slot": 36
+  },
+  {
+    "restaurant_id": "6856dfb32bf884769da1a8f9",
+    "slot_date": "2025-09-04",
+    "slot_time": "15:00",
+    "booked_seats_per_slot": 36,
+    "max_seats_per_slot": 36
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "restaurant_id": "6856dfb32bf884769da1a8f9",
+    "slot_date": "2025-09-04",
+    "slot_time": "18:00",
+    "total_seats_hold": 8,
+    "user_id": "64c6f99f4d4a5b2a63f9e002",
+    "expires_at": "2025-07-05T18:10:00.000Z"
+  },
+  {
+    "restaurant_id": "6856dfb32bf884769da1a8f9",
+    "slot_date": "2025-09-04",
+    "slot_time": "18:00",
+    "total_seats_hold": 5,
+    "user_id": "64c6f99f4d4a5b2a63f9e003",
+    "expires_at": "2025-07-05T18:10:00.000Z"
+  },
+  {
+    "restaurant_id": "6856dfb32bf884769da1a8f9",
+    "slot_date": "2025-09-04",
+    "slot_time": "17:00",
+    "total_seats_hold": 5,
+    "user_id": "64c6f99f4d4a5b2a63f9e004",
+    "expires_at": "2025-07-05T18:10:00.000Z"
+  },
+  {
+    "restaurant_id": "6856dfb32bf884769da1a8f9",
+    "slot_date": "2025-09-04",
+    "slot_time": "17:00",
+    "total_seats_hold": 30,
+    "user_id": "64c6f99f4d4a5b2a63f9e004",
+    "expires_at": "2025-07-05T18:10:00.000Z"
+  }
+]

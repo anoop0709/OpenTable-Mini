@@ -1,0 +1,31 @@
+{
+  "name": "demo-repo",
+  "version": "0.2.0",
+  "description": "Book My Menu Back-End",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon src/app.js",
+    "format": "prettier --write src/"
+  },
+  "dependencies": {
+    "@primer/css": "17.0.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.1",
+    "express-session": "^1.18.1",
+    "joi": "^17.13.3",
+    "moment": "^2.30.1",
+    "mongoose": "^8.15.1",
+    "nocache": "^4.0.0",
+    "nodemon": "^3.1.10",
+    "qrcode": "^1.5.4",
+    "twilio": "^5.7.1",
+    "urlencode": "^2.0.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
