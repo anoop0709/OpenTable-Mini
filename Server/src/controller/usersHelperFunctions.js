@@ -105,17 +105,9 @@ export const userLogin = async (req, res) => {
 
 export const userLogout = (req, res) => {
   try {
-    const accessToken = '';
-    const refreshToken = '';
     return res
-      .cookie('accessToken', accessToken, {
-        ...COOKIE_OPTIONS,
-        maxAge: MAX_AGE_HOUR,
-      })
-      .cookie('refreshToken', refreshToken, {
-        ...COOKIE_OPTIONS,
-        maxAge: MAX_AGE_DAY,
-      })
+      .clearCookie('accessToken', COOKIE_OPTIONS)
+      .clearCookie('refreshToken', COOKIE_OPTIONS)
       .status(200)
       .json({
         message: 'user logged out',
@@ -135,18 +127,32 @@ export const refreshUser = async (req, res) => {
       });
     }
     const { JWT_SECRET_REFRESH_KEY } = process.env;
-    const decodedToken = jwt.decode(refreshToken);
+    
+    // Decode without verification first to get userId
+    let decodedToken;
+    try {
+      decodedToken = jwt.decode(refreshToken);
+      if (!decodedToken || !decodedToken.sub) {
+        throw new Error('Invalid token structure');
+      }
+    } catch (error) {
+      return res.status(200).json({ data: { user: null } });
+    }
+
     const userId = decodedToken.sub;
     const userDetails = await User.findOne({ _id: userId });
+    
     if (!userDetails || userDetails.refreshToken !== refreshToken) {
-      throw new Error('invalid refresh token');
+      return res.status(200).json({ data: { user: null } });
     }
-    const userResponse = generateUserResponse(userDetails);
-    jwt.verify(refreshToken, JWT_SECRET_REFRESH_KEY, (err, user) => {
+
+    // Now verify the token
+    jwt.verify(refreshToken, JWT_SECRET_REFRESH_KEY, (err, decoded) => {
       if (err) {
-        throw new Error(err);
+        return res.status(200).json({ data: { user: null } });
       }
       const { accessToken } = generateJWTtokens(userDetails);
+      const userResponse = generateUserResponse(userDetails);
       return res
         .cookie('accessToken', accessToken, {
           ...COOKIE_OPTIONS,
@@ -189,6 +195,19 @@ export const holdSlotHandler = async (req, res) => {
       throw new Error(error);
     }
     const user = req?.user;
+    
+    // Check if user already has an active hold for this slot
+    const existingHold = await SlotHold.findOne({
+      restaurant_id: new Types.ObjectId(restaurantId),
+      slot_date: date,
+      slot_time: time,
+      user_id: new Types.ObjectId(user.sub),
+    });
+    
+    if (existingHold) {
+      return res.status(200).json(existingHold);
+    }
+    
     const pipeline = holdSeatsPipeline(restaurantId, date, time);
     const [seatsBooked = [], seatsHold = []] = await Promise.all([
       Slot.find(
@@ -212,7 +231,7 @@ export const holdSlotHandler = async (req, res) => {
     if (!isSeatsAvailableToHold) {
       throw new Error('The slot you trying to book is not available now');
     }
-    const slotHoldResponse = await SlotHold.insertOne({
+    const slotHoldResponse = await SlotHold.create({
       restaurant_id: restaurantId,
       slot_date: date,
       slot_time: time,
@@ -279,6 +298,7 @@ export const confirmBookingHandler = async (req, res) => {
       date,
       time,
       people_count: peopleCount,
+      people_joined: 1,
       status: 'confirmed',
       users: [userBookingObj],
     };
@@ -358,11 +378,13 @@ export const confirmBookingHandler = async (req, res) => {
 export const getSlotHoldByUser = async (req, res) => {
   try {
     const { slotHoldId } = req.params;
+    const { sub } = req.user;
     const activeHoldedSlotByUser = await SlotHold.find({
       _id: new Types.ObjectId(slotHoldId),
+      user_id: new Types.ObjectId(sub),
     });
-    if (!activeHoldedSlotByUser) {
-      throw new Error('slot expired');
+    if (!activeHoldedSlotByUser || !activeHoldedSlotByUser.length) {
+      throw new Error('slot expired or not found');
     }
     return res.status(200).json({ data: activeHoldedSlotByUser });
   } catch (error) {
@@ -557,27 +579,35 @@ export const getInvitationById = async (req, res) => {
   try {
     const { bookingId } = req.params;
 
-    const invitationPipeline = invitationPipeline({ bookingId });
-    const invitationResponse = await Booking.aggregate(invitationPipeline);
+    const pipeline = invitationPipeline({ bookingId });
+    const invitationResponse = await Booking.aggregate(pipeline);
+    
+    if (!invitationResponse || !invitationResponse.length) {
+      return res.status(404).json({
+        message: 'invitation not found',
+        data: null,
+      });
+    }
 
+    const invitation = invitationResponse[0];
     const expired = isDateTimeExpired(
       moment(invitation.date).format('YYYY/MM/DD'),
       invitation.time
     );
 
     if (
-      (expired || invitationResponse[0].status === 'cancelled') &&
-      invitationResponse[0].can_join === true
+      (expired || invitation.status === 'cancelled') &&
+      invitation.can_join === true
     ) {
-      invitationResponse[0].can_join = false;
+      invitation.can_join = false;
       await Booking.findByIdAndUpdate(
-        { _id: invitationResponse[0]._id },
+        { _id: invitation._id },
         { $set: { can_join: false } }
       );
     }
     return res.status(200).json({
       message: 'invitation details',
-      data: { invitationResponse: invitationResponse[0] },
+      data: { invitationResponse: invitation },
     });
   } catch (error) {
     return res.status(500).send(error.message);
@@ -587,11 +617,22 @@ export const getInvitationById = async (req, res) => {
 export const getBookingsById = async (req, res) => {
   try {
     const { bookingId } = req.params;
+    const { sub } = req.user;
     const bookingsPipeline = bookingPipeline({ bookingId });
     const booking = await Booking.aggregate(bookingsPipeline);
     if (!booking.length) {
-      return res.status(200).json({
-        message: 'booking details',
+      return res.status(404).json({
+        message: 'booking not found',
+        data: [],
+      });
+    }
+    // Verify user is part of this booking
+    const isUserInBooking = booking[0].users?.some(
+      (user) => user.user_id.toString() === sub
+    );
+    if (!isUserInBooking) {
+      return res.status(403).json({
+        message: 'unauthorized to view this booking',
         data: [],
       });
     }
@@ -665,9 +706,18 @@ export const getAllBookingsByIds = async (req, res) => {
 export const cancelBookingById = async (req, res) => {
   try {
     const { bookingId } = req.body;
+    const { sub } = req.user;
     const booking = await Booking.findById({ _id: bookingId });
     if (!booking) {
       throw new Error('Error retriving booking');
+    }
+    // Verify user is host or part of the booking
+    const isHost = booking.host_user_id.toString() === sub;
+    const isParticipant = booking.users?.some(
+      (user) => user.user_id.toString() === sub
+    );
+    if (!isHost && !isParticipant) {
+      throw new Error('Unauthorized to cancel this booking');
     }
     if (booking.status === 'cancelled') {
       throw new Error('Booking already cancelled');
@@ -708,7 +758,7 @@ export const cancelBookingById = async (req, res) => {
       ),
     ]);
 
-    if (updatedSlot.booked_seats_per_slot <= 0) {
+    if (updatedSlot && updatedSlot.booked_seats_per_slot <= 0) {
       await Slot.deleteOne({ _id: updatedSlot._id });
     }
 
@@ -727,10 +777,16 @@ export const addMenuToBookingHandler = async (req, res) => {
   try {
     const { bookingId, menuItems } = req.body;
     const { sub } = req?.user;
+    
+    if (!menuItems || !menuItems.length) {
+      throw new Error('Menu items are required');
+    }
+    
     const formattedMenu = menuItems.map((item) => ({
       item_id: new Types.ObjectId(item.menuId),
       item_qty: Number(item.qty),
     }));
+    
     const result = await Booking.findOneAndUpdate(
       { _id: bookingId, 'users.user_id': sub },
       {
@@ -740,9 +796,14 @@ export const addMenuToBookingHandler = async (req, res) => {
       },
       {
         arrayFilters: [{ 'user.user_id': sub }],
-      },
-      { new: true }
+        new: true,
+      }
     );
+    
+    if (!result) {
+      throw new Error('Booking not found or user not part of this booking');
+    }
+    
     return res.status(200).json({
       message: 'booking updated',
       data: { result },

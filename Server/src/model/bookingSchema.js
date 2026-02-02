@@ -65,9 +65,9 @@ const bookingSchema = new Schema(
       default: 1,
       validate: {
         validator: function (value) {
-          return value <= this.people_count - 1;
+          return value <= this.people_count;
         },
-        message: `not allowed`,
+        message: `People joined cannot exceed people count`,
       },
     },
     can_join: {

@@ -11,11 +11,18 @@ export const userAuthentication = (req, res, next) => {
       .status(401)
       .json({ message: 'Authentication failed! no token provided' });
   }
-  jwt.verify(accessToken, JWT_SECRET_ACCESS_KEY, (err, user) => {
+  jwt.verify(accessToken, JWT_SECRET_ACCESS_KEY, (err, decoded) => {
     if (err) {
-      return res.status(403).send({ message: err.message });
+      if (err.name === 'TokenExpiredError') {
+        return res.status(401).json({ message: 'Token expired, please refresh' });
+      }
+      return res.status(403).json({ message: 'Invalid token' });
     }
-    req.user = user;
+    // Convert ObjectId to string for consistency
+    req.user = {
+      ...decoded,
+      sub: decoded.sub.toString()
+    };
     next();
   });
 };

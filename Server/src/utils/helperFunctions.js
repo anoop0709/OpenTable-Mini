@@ -48,7 +48,7 @@ export const generateJWTtokens = (user, generateRefreshToken = false) => {
     sub: _id,
   };
   const accessToken = jwt.sign(payload, JWT_SECRET_ACCESS_KEY, {
-    expiresIn: '1H',
+    expiresIn: '1h',
   });
   let refreshToken = '';
   if (generateRefreshToken) {

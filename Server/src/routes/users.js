@@ -20,13 +20,14 @@ import {
   getInvitationById,
 } from '../controller/usersHelperFunctions.js';
 import { userAuthentication } from '../middleWare/authorizer.js';
+import { otpRateLimiter, loginRateLimiter } from '../middleWare/rateLimiter.js';
 import { menuByRestaurantIdHandler } from '../controller/restaurantsHelperFunctions.js';
 
 const router = express.Router();
 
 // user authentication and login
-router.post('/send-otp', sendOtp);
-router.post('/login', userLogin);
+router.post('/send-otp', otpRateLimiter, sendOtp);
+router.post('/login', loginRateLimiter, userLogin);
 router.get('/logout', userLogout);
 router.get('/refresh', refreshUser);
 router.get('/me', userAuthentication, getUserHandler);

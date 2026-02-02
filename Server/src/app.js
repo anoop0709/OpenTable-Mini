@@ -8,6 +8,7 @@ import noCache from 'nocache';
 import fileupload from 'express-fileupload';
 import './config/dbConfig.js';
 import { corsOptions } from './config/corsConfig.js';
+import { generalRateLimiter } from './middleWare/rateLimiter.js';
 
 const app = express();
 
@@ -18,6 +19,7 @@ app.use(cookieParser());
 app.use(noCache());
 app.use(fileupload());
 app.use(cors(corsOptions));
+app.use(generalRateLimiter);
 app.listen(process.env.PORT);
 
 app.use('/user', Users);
